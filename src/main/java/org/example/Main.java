@@ -31,11 +31,11 @@ public class Main {
         System.out.println();
 
         // Вывод информации о прямоугольниках
-        //System.out.println("=== ПРЯМОУГОЛЬНИКИ ===");
-        //System.out.println("Прямоугольник 1: " + rectangle1);
-        //System.out.println("Площадь: " + rectangle1.getArea());
-        //System.out.println("Периметр: " + rectangle1.getPerimeter());
-        //System.out.println();
+        System.out.println("=== ПРЯМОУГОЛЬНИКИ ===");
+        System.out.println("Прямоугольник 1: " + rectangle1);
+        System.out.println("Площадь: " + rectangle1.getArea());
+        System.out.println("Периметр: " + rectangle1.getPerimeter());
+        System.out.println();
 
         System.out.println("Прямоугольник 2: " + rectangle2);
         System.out.println("Площадь: " + rectangle2.getArea());
